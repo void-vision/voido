@@ -21,7 +21,7 @@
 
 > Build a beat studio with trains that move in time with the music. Give me Tokyo, Osaka and Seoul.
 
-In the demo, Void turns this brief into eight tasks. One agent draws the skyline while another programs the drums. A third syncs the train to the beat. Follow the handoffs on the canvas, then try the studio yourself.
+In the demo, Light turns this brief into eight tasks. One agent draws the skyline while another programs the drums. A third syncs the train to the beat. Follow the handoffs on the canvas, then try the studio yourself.
 
 **[Watch the 60-second film](https://voido.ai/nightline/film.mp4)** · **[Try the interactive demo](https://voido.ai/#nightline)**
 
