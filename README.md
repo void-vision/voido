@@ -1,68 +1,48 @@
-<img src="assets/logo.png" alt="Voido" width="72" />
+<p align="center">
+  <a href="https://voido.ai/"><img src="assets/logo.png" width="80" alt="Voido" /></a>
+</p>
 
-# Voido
+<h1 align="center">Voido</h1>
 
-**Manage all your agents in one place on your Mac.**
+<p align="center">
+  Turn a line in your notes into a task, run AI agents in parallel, and review their work in one place.
+</p>
 
-[![Website](https://img.shields.io/badge/Website-voido.ai-007ec6?style=flat-square&logo=googlechrome&logoColor=white)](https://voido.ai/)
-[![Issues](https://img.shields.io/github/issues/void-vision/voido?style=flat-square&logo=github)](https://github.com/void-vision/voido/issues)
-[![Stars](https://img.shields.io/github/stars/void-vision/voido?style=flat-square&logo=github)](https://github.com/void-vision/voido/stargazers)
-[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Z3fh88qHwN)
+<p align="center">
+  <a href="https://voido.ai/download">Download</a> ·
+  <a href="https://app.voido.ai/">Open web app</a> ·
+  <a href="https://docs.voido.ai/en">Docs</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-[Website & downloads](https://voido.ai) · [Report a bug](https://github.com/void-vision/voido/issues/new) · [Request a feature](https://github.com/void-vision/voido/issues/new) · [简体中文](README.zh-CN.md)
+[![Your agents, making things. Watch the Nightline concept film.](assets/nightline.gif)](https://voido.ai/nightline/film.mp4)
 
-Hand work to Claude Code, Codex or your own API, follow its progress, and review the results. Your notes, tasks and calendar give agents the context they need.
+## Nightline · Concept demo
 
-## A look inside
+> Build a beat studio with trains that move in time with the music. Give me Tokyo, Osaka and Seoul.
 
-### Note → Task
+In the demo, Void turns this brief into eight tasks. One agent draws the skyline while another programs the drums. A third syncs the train to the beat. Follow the handoffs on the canvas, then try the studio yourself.
 
-Turn a line in a note into a task, assign it to an agent, and review the result on the same line.
+**[Watch the 60-second film](https://voido.ai/nightline/film.mp4)** · **[Try the interactive demo](https://voido.ai/#nightline)**
 
-[![A note with a task and the agent's result](assets/note-task-en.webp)](assets/note-task-en.webp)
+[![Nightline music studio with a step sequencer and three city presets](assets/nightline-studio.webp)](https://voido.ai/#nightline)
 
-### Parallel Agents
+## Inside Voido
 
-Run tasks in parallel and see which agents are running, waiting for approval, or ready for review.
+### From notes to a task board
 
-[![The Parallel Agents view showing tasks and their agent status](assets/parallel-agents-en.webp)](assets/parallel-agents-en.webp)
+Turn a line into a task without losing the note it came from. Connect Claude Code, Codex, your ChatGPT account or your own API. Use the board to see what's in progress and what needs your input.
 
-### Orchestration
+[![Tasks grouped by status on the Voido board](assets/kanban-hd.webp)](assets/kanban-hd.webp)
 
-Give one agent a job to split into subtasks and run with multiple agents.
+### Map out a project
 
-[![The orchestration canvas showing an agent and its subtasks](assets/orchestration-en.webp)](assets/orchestration-en.webp)
+Start with a launch goal. Compare pricing and review user interviews in parallel, then trace which changes need to pass testing before you write the release notes.
 
-## More of Voido
-
-### Plan with AI
-
-Review suggested time blocks alongside your week.
-
-[![Voido calendar with AI planning suggestions](assets/calendar-en.webp)](assets/calendar-en.webp)
-
-### Turn a goal into a project
-
-Keep the conversation, project goal, outline and resources together.
-
-[![Voido project and AI conversation](assets/project-en.webp)](assets/project-en.webp)
-
-### Tasks with context
-
-See grouped tasks and the AI work that created or updated them.
-
-[![Voido task list and AI task changes](assets/tasks-en.webp)](assets/tasks-en.webp)
-
-### Canvas
-
-Arrange related tasks side by side and follow each agent’s progress on the canvas.
-
-[![Voido canvas showing agent tasks and run progress](assets/canvas-en.webp)](assets/canvas-en.webp)
+[![A launch plan with connected tasks on the Voido canvas](assets/canvas-hd.webp)](assets/canvas-hd.webp)
 
 ## Feedback
 
-Found something that does not work, or have an idea for Voido? [Open an issue](https://github.com/void-vision/voido/issues/new).
+[Report a bug or request a feature](https://github.com/void-vision/voido/issues/new) · [Join Discord](https://discord.gg/Z3fh88qHwN)
 
-For bugs, please include your macOS and Voido versions, the steps to reproduce, and what you expected to happen. Screenshots or short recordings help; remove private information before sharing them.
-
-This repository is for product information and community feedback. Visit [voido.ai](https://voido.ai) for downloads and the latest product details.
+For bugs, include your operating system, Voido version, steps to reproduce, and what you expected and saw. Remove private information from screenshots or recordings before sharing.
