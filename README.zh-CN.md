@@ -15,11 +15,21 @@
   <a href="README.md">English</a>
 </p>
 
+[![白猫 Light 协调视频、文案和设计，完成一次产品发布](assets/launch.gif)](https://voido.ai/launch/film.mp4)
+
+**[观看 30 秒概念短片](https://voido.ai/launch/film.mp4)** · [分章节查看演示](https://voido.ai/zh#launch) · [下载 MP4](assets/launch.mp4?raw=true)
+
 ## 从一段录屏到三个平台的发布计划
 
 > 用更新记录和录屏剪一条 30 秒的视频，再写一篇图文教程。先让我看成稿，确认后再安排发布。
 
 Voido 里的白猫 Light 是你的 AI 助手。这个例子里，Light 把工作分给三个 Agent，一个剪视频，一个写中英文文案，一个做封面和插图。
+
+### 在 iPhone 上确认成稿
+
+电脑继续工作，你可以在 iPhone 锁屏或灵动岛查看进度。打开对话检查成稿，再告诉 Light 哪些内容可以排期。
+
+![概念短片中的手机确认场景，三项任务已完成](assets/phone-review.jpg)
 
 ### 周五的发布日历
 
@@ -33,17 +43,7 @@ Voido 里的白猫 Light 是你的 AI 助手。这个例子里，Light 把工作
 
 这个例子需要先给 Agent 接入发布工具，并授权相应的平台账号。任务执行后，可以在运行结果里核对发布链接。
 
-## Nightline · 概念演示
-
-[![多个 Agent 一起制作 Nightline，点击观看概念短片](assets/nightline.gif)](https://voido.ai/nightline/film.mp4)
-
-> 做一个能编鼓点的音乐工作室，让列车跟着节拍走。场景要有东京、大阪和首尔。
-
-Light 把这段需求拆成八个任务，分给其他 Agent。一个 Agent 画城市天际线，一个编鼓点，另一个让列车跟上节拍。你可以在画布上看它们怎么配合，最后亲手改几拍，听听效果。
-
-**[观看 60 秒短片](https://voido.ai/nightline/film.mp4)** · **[体验交互演示](https://voido.ai/zh#nightline)**
-
-[![Nightline 音乐工作室，可以切换城市场景、编辑鼓点](assets/nightline-studio.webp)](https://voido.ai/zh#nightline)
+![概念短片里的周五发布排期](assets/publishing-calendar.jpg)
 
 ## 在 Voido 里工作
 
@@ -52,12 +52,6 @@ Light 把这段需求拆成八个任务，分给其他 Agent。一个 Agent 画�
 把一行笔记变成任务，随时可以回看原文。接入 Claude Code、Codex、ChatGPT 账号或自己的 API 后，在看板上就能看到哪些任务正在进行，哪些需要你跟进。
 
 [![Voido 看板按状态排列任务](assets/kanban-hd.webp)](assets/kanban-hd.webp)
-
-### 在画布上安排项目
-
-从发布目标出发，把竞品定价调研和用户访谈整理分给两个 Agent 同时做。顺着连线往下看，就知道写更新日志前，哪些改动还得先通过测试。
-
-[![Voido 画布上的发布计划和任务连线](assets/canvas-hd.webp)](assets/canvas-hd.webp)
 
 ## 欢迎反馈
 
