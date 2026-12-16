@@ -15,13 +15,31 @@
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-[![Your agents, making things. Watch the Nightline concept film.](assets/nightline.gif)](https://voido.ai/nightline/film.mp4)
+## From a screen recording to launch day
+
+> Turn my release notes and screen recording into a 30-second video and an illustrated post. Show me the drafts before scheduling anything.
+
+Light is the white cat in Voido and your AI assistant. In this example, Light splits the work among three agents. One edits the video, one writes the captions in English and Chinese, and one designs the cover and illustrations.
+
+### Friday’s publishing calendar
+
+Once you approve the drafts, schedule a separate Claude or Codex task for each post. In Voido’s desktop calendar, select the dots under Friday in the week view to see the schedule.
+
+| Friday · local time | Platform | Scheduled task |
+| --- | --- | --- |
+| 9:00 AM | X | Post the 30-second clip with a short release note |
+| 12:30 PM | Xiaohongshu | Publish the illustrated guide in Chinese |
+| 6:00 PM | YouTube | Upload the subtitled video with its cover |
+
+This example assumes the agent has a publishing tool and permission to post to each account. Check the task results for the live links.
 
 ## Nightline · Concept demo
 
+[![Your agents, making things. Watch the Nightline concept film.](assets/nightline.gif)](https://voido.ai/nightline/film.mp4)
+
 > Build a beat studio with trains that move in time with the music. Give me Tokyo, Osaka and Seoul.
 
-In the demo, Light turns this brief into eight tasks. One agent draws the skyline while another programs the drums. A third syncs the train to the beat. Follow the handoffs on the canvas, then try the studio yourself.
+Light splits the brief into eight tasks and assigns them to other agents. One agent draws the skyline while another programs the drums. A third syncs the train to the beat. Follow the handoffs on the canvas, then try the studio yourself.
 
 **[Watch the 60-second film](https://voido.ai/nightline/film.mp4)** · **[Try the interactive demo](https://voido.ai/#nightline)**
 
