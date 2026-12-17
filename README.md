@@ -5,7 +5,7 @@
 <h1 align="center">Voido</h1>
 
 <p align="center">
-  Turn a line in your notes into a task, run AI agents in parallel, and review their work in one place.
+  <strong>One AI team. Any workflow.</strong>
 </p>
 
 <p align="center">
@@ -15,43 +15,36 @@
   <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-[![Light coordinates video, copy and design for a product launch](assets/launch.gif)](https://voido.ai/launch/film.mp4)
+Describe what you want to get done. Light, the white cat in Voido, breaks it into tasks and coordinates your AI agents. Follow their work on the canvas and step in when a decision needs you.
 
-**[Watch the 30-second concept film](https://voido.ai/launch/film.mp4)** · [Explore all six chapters](https://voido.ai/#launch) · [Download MP4](assets/launch.mp4?raw=true)
+[![Light coordinates four workflows across coding, daily work, writing and video](assets/workflows.gif)](https://voido.ai/workflows/film.mp4)
 
-## From a screen recording to launch day
+**[Watch the 60-second concept film](https://voido.ai/workflows/film.mp4)** · [Explore the workflows](https://voido.ai/#workflows) · [Download MP4](assets/workflows.mp4?raw=true)
 
-> Turn my release notes and screen recording into a 30-second video and an illustrated post. Show me the drafts before scheduling anything.
+## What does your workflow look like?
 
-Light is the white cat in Voido and your AI assistant. In this example, Light splits the work among three agents. One edits the video, one writes the captions in English and Chinese, and one designs the cover and illustrations.
-
-### Review the drafts on your iPhone
-
-Leave your Mac running and follow each agent’s progress on the Lock Screen or Dynamic Island. Open the conversation to review the drafts and tell Light what to schedule.
-
-![Concept film showing the three completed tasks and a reply to Light](assets/phone-review.jpg)
-
-### Friday’s publishing calendar
-
-Once you approve the drafts, schedule a separate Claude or Codex task for each post. In Voido’s desktop calendar, select the dots under Friday in the week view to see the schedule.
-
-| Friday · local time | Platform | Scheduled task |
+| Start with | Your agents | Your call |
 | --- | --- | --- |
-| 9:00 AM | X | Post the 30-second clip with a short release note |
-| 12:30 PM | Xiaohongshu | Publish the illustrated guide in Chinese |
-| 6:00 PM | YouTube | Upload the subtitled video with its cover |
+| A login bug | Reproduce the loop, fix session expiry and run regression tests | Open a pull request? |
+| Meeting notes | Pull out action items, check the calendar and draft replies | Move the design review to 9:30? |
+| A novel in progress | Research the setting, suggest endings and draft a chapter | Which ending should the writer use? |
+| A screen recording | Edit a clip, write posts and design a cover | Which version should go live? |
 
-This example assumes the agent has a publishing tool and permission to post to each account. Check the task results for the live links.
+## Inside a workflow · Writing a book
 
-![Friday’s publishing schedule in the concept film](assets/publishing-calendar.jpg)
+> It’s four in the morning at the bakery. Give me three endings for chapter four.
 
-## Inside Voido
+For *The Quiet Hours*, one cat gathers details about the bakery while another explores endings. You pick the one where a regular never shows up. The writer drafts the scene, the illustrator sketches the empty stool, and a fifth cat collects reader feedback for the next revision.
 
-### From notes to a task board
+![The Quiet Hours, chapter four, with illustration and reader feedback in the concept film](assets/chapter-four.jpg)
 
-Turn a line into a task without losing the note it came from. Connect Claude Code, Codex, your ChatGPT account or your own API. Use the board to see what's in progress and what needs your input.
+## Keep work moving from your iPhone
 
-[![Tasks grouped by status on the Voido board](assets/kanban-hd.webp)](assets/kanban-hd.webp)
+Check progress on the Lock Screen or Dynamic Island and open the conversation to reply. For a launch, you might approve the cover on your phone, then schedule Friday’s posts with Claude or Codex and check the times in Voido’s calendar.
+
+![Concept film showing the approved clip and Friday’s publishing schedule](assets/publishing-calendar.jpg)
+
+Posting to X, Xiaohongshu or YouTube requires a publishing tool and permission for each account.
 
 ## Feedback
 
